@@ -8,7 +8,7 @@ import os
 from datetime import datetime, timedelta
 
 
-SECRET_KEY = "super_secret_key_change_me"
+SECRET_KEY = "super_secret_key_change_me"rededwedwefjhweufwef
 
 
 class AuthHandler:
